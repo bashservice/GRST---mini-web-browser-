@@ -13,6 +13,8 @@ Natywna aplikacja desktopowa dla systemu Linux napisana w **100% w czystym Ruśc
 - **Data i czas** — pasek pokazuje datę i godzinę laptopa. Aplikacja Zegar pozwala przełączyć się na zegar GRST, wybrać strefę czasową i ustawić własną datę oraz godzinę; nie zmienia czasu systemowego.
 - **Schowek** — Ctrl+C/X/V/Z działa w edytowalnych polach. Ctrl+C kopiuje zaznaczony tekst strony, jeśli zaznaczenie istnieje.
 
+https://github.com/user-attachments/assets/149b5f31-7f55-41d2-9728-3ad223bf9ea8
+
 ## Budowanie i uruchamianie
 
 1. (Opcjonalnie) Zbuduj lokalne proxy HTTP w Go (jeśli chcesz pobierać prawdziwe strony WWW):
