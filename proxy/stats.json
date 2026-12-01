@@ -1,0 +1,10 @@
+{
+  "pages_fetched": 48,
+  "total_raw_bytes": 16645353,
+  "total_clean_bytes": 759758,
+  "total_saved_bytes": 15885595,
+  "skipped_images": 780,
+  "skipped_videos": 61,
+  "skipped_links": 1143,
+  "blocked_domains": 0
+}

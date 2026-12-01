@@ -1,0 +1,9 @@
+[package]
+name = "grst"
+version = "0.5.0"
+edition = "2021"
+license = "MIT"
+description = "GRST — własny silnik okna X11, renderer HTML i retro gry"
+
+# ZERO zewnętrznych zależności w Cargo — tylko czysta biblioteka standardowa Rusta + natywne libX11 systemu Linux!
+[dependencies]
